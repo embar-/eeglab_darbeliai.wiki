@@ -1,1 +1,3 @@
-Welcome to the eeglab_darbeliai wiki!
+[Lietuvių kalba](0_LT)
+
+[English language](0_EN)
