@@ -1,12 +1,8 @@
-## Requirements
-
 Before using Darbeliai, you must install:
 
 * MATLAB
 
 * EEGLAB 12 or newer is recommended
-
-## Installation
 
 You can install Darbeliai plugin for EEGLAB by one of three ways. Note: Last two methods will (or will not) install a bit different version compared to installation via EEGLAB plugins' menu. 
 
