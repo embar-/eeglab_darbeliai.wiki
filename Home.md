@@ -1,3 +1,3 @@
-[Lietuvių kalba](LT)
+[Lietuvių kalba](0. LT)
 
-[English language](EN)
+[English language](0. EN)
