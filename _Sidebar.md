@@ -15,21 +15,7 @@
 
 * [Installation](2. Installation)	
 
-* Usage
-
-    * [Common behaviour](3.1. Common behaviour)
-
-    * [Renaming datasets and/or updating datased information](3.2. Renaming datasets)
-
-    * [Serial processing](3.3. Serial processing)
-
-    * [Complex epoching](3.4. Complex epoching)
-
-    * [ERP properties and export](3.5. ERP properties and export)
-
-    * [Spectral power](3.6. Spectral power)
-
-    * [Custom command execution](3.7. Custom command)
+* [Usage](3. Usage)
 
 * [Settings](4. Settings)
 
